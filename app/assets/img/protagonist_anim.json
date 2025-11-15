@@ -1,0 +1,196 @@
+{
+    "anims": [
+        {
+            "key": "idle",
+            "type": "frames",
+            "repeat": -1,
+            "frameRate": 12,
+            "frames": [
+                {
+                    "key": "protagonist",
+                    "frame": "idle_1"
+                },
+                {
+                    "key": "protagonist",
+                    "frame": "idle_2"
+                },
+                {
+                    "key": "protagonist",
+                    "frame": "idle_3"
+                },
+                {
+                    "key": "protagonist",
+                    "frame": "idle_4"
+                },
+                {
+                    "key": "protagonist",
+                    "frame": "idle_5"
+                },
+                {
+                    "key": "protagonist",
+                    "frame": "idle_6"
+                }
+            ]
+        },
+        {
+            "key": "walk_straight_down",
+            "type": "frames",
+            "repeat": -1,
+            "frameRate": 12,
+            "frames": [
+                {
+                    "key": "protagonist",
+                    "frame": "walk_straight_down_1"
+                },
+                {
+                    "key": "protagonist",
+                    "frame": "walk_straight_down_2"
+                },
+                {
+                    "key": "protagonist",
+                    "frame": "walk_straight_down_3"
+                },
+                {
+                    "key": "protagonist",
+                    "frame": "walk_straight_down_4"
+                },
+                {
+                    "key": "protagonist",
+                    "frame": "walk_straight_down_5"
+                },
+                {
+                    "key": "protagonist",
+                    "frame": "walk_straight_down_6"
+                }
+            ]
+        },
+        {
+            "key": "walk_diagonal_down",
+            "type": "frames",
+            "repeat": -1,
+            "frameRate": 12,
+            "frames": [
+                {
+                    "key": "protagonist",
+                    "frame": "walk_diagonal_down_1"
+                },
+                {
+                    "key": "protagonist",
+                    "frame": "walk_diagonal_down_2"
+                },
+                {
+                    "key": "protagonist",
+                    "frame": "walk_diagonal_down_3"
+                },
+                {
+                    "key": "protagonist",
+                    "frame": "walk_diagonal_down_4"
+                },
+                {
+                    "key": "protagonist",
+                    "frame": "walk_diagonal_down_5"
+                },
+                {
+                    "key": "protagonist",
+                    "frame": "walk_diagonal_down_6"
+                }
+            ]
+        },
+        {
+            "key": "walk_side",
+            "type": "frames",
+            "repeat": -1,
+            "frameRate": 12,
+            "frames": [
+                {
+                    "key": "protagonist",
+                    "frame": "walk_side_1"
+                },
+                {
+                    "key": "protagonist",
+                    "frame": "walk_side_2"
+                },
+                {
+                    "key": "protagonist",
+                    "frame": "walk_side_3"
+                },
+                {
+                    "key": "protagonist",
+                    "frame": "walk_side_4"
+                },
+                {
+                    "key": "protagonist",
+                    "frame": "walk_side_5"
+                },
+                {
+                    "key": "protagonist",
+                    "frame": "walk_side_6"
+                }
+            ]
+        },
+        {
+            "key": "walk_straight_up",
+            "type": "frames",
+            "repeat": -1,
+            "frameRate": 12,
+            "frames": [
+                {
+                    "key": "protagonist",
+                    "frame": "walk_straight_up_1"
+                },
+                {
+                    "key": "protagonist",
+                    "frame": "walk_straight_up_2"
+                },
+                {
+                    "key": "protagonist",
+                    "frame": "walk_straight_up_3"
+                },
+                {
+                    "key": "protagonist",
+                    "frame": "walk_straight_up_4"
+                },
+                {
+                    "key": "protagonist",
+                    "frame": "walk_straight_up_5"
+                },
+                {
+                    "key": "protagonist",
+                    "frame": "walk_straight_up_6"
+                }
+            ]
+        },
+        {
+            "key": "walk_diagonal_up",
+            "type": "frames",
+            "repeat": -1,
+            "frameRate": 12,
+            "frames": [
+                {
+                    "key": "protagonist",
+                    "frame": "walk_diagonal_up_1"
+                },
+                {
+                    "key": "protagonist",
+                    "frame": "walk_diagonal_up_2"
+                },
+                {
+                    "key": "protagonist",
+                    "frame": "walk_diagonal_up_3"
+                },
+                {
+                    "key": "protagonist",
+                    "frame": "walk_diagonal_up_4"
+                },
+                {
+                    "key": "protagonist",
+                    "frame": "walk_diagonal_up_5"
+                },
+                {
+                    "key": "protagonist",
+                    "frame": "walk_diagonal_up_6"
+                }
+            ]
+        }
+    ]
+}

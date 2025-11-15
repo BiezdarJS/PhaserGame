@@ -1,0 +1,476 @@
+{
+  "frames": [
+    {
+      "filename": "walk_straight_down_1",
+      "frame": {
+        "w": 460,
+        "h": 460,
+        "x": 0,
+        "y": 0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "filename": "walk_straight_down_2",
+      "frame": {
+        "w": 460,
+        "h": 460,
+        "x": 460,
+        "y": 0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "filename": "walk_straight_down_3",
+      "frame": {
+        "w": 460,
+        "h": 460,
+        "x": 0,
+        "y": 460
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "filename": "walk_straight_down_4",
+      "frame": {
+        "w": 460,
+        "h": 460,
+        "x": 460,
+        "y": 460
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "filename": "walk_straight_down_5",
+      "frame": {
+        "w": 460,
+        "h": 460,
+        "x": 0,
+        "y": 920
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "filename": "walk_straight_down_6",
+      "frame": {
+        "w": 460,
+        "h": 460,
+        "x": 460,
+        "y": 920
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "filename": "walk_diagonal_down_1",
+      "frame": {
+        "w": 460,
+        "h": 460,
+        "x": 0,
+        "y": 1380
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "filename": "walk_diagonal_down_2",
+      "frame": {
+        "w": 460,
+        "h": 460,
+        "x": 460,
+        "y": 1380
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "filename": "walk_diagonal_down_3",
+      "frame": {
+        "w": 460,
+        "h": 460,
+        "x": 0,
+        "y": 1840
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "filename": "walk_diagonal_down_4",
+      "frame": {
+        "w": 460,
+        "h": 460,
+        "x": 460,
+        "y": 1840
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "filename": "walk_diagonal_down_5",
+      "frame": {
+        "w": 460,
+        "h": 460,
+        "x": 0,
+        "y": 2300
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "filename": "walk_diagonal_down_6",
+      "frame": {
+        "w": 460,
+        "h": 460,
+        "x": 460,
+        "y": 2300
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "filename": "walk_side_1",
+      "frame": {
+        "w": 460,
+        "h": 460,
+        "x": 0,
+        "y": 2760
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "filename": "walk_side_2",
+      "frame": {
+        "w": 460,
+        "h": 460,
+        "x": 460,
+        "y": 2760
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "filename": "walk_side_3",
+      "frame": {
+        "w": 460,
+        "h": 460,
+        "x": 0,
+        "y": 3220
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "filename": "walk_side_4",
+      "frame": {
+        "w": 460,
+        "h": 460,
+        "x": 460,
+        "y": 3220
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "filename": "walk_side_5",
+      "frame": {
+        "w": 460,
+        "h": 460,
+        "x": 0,
+        "y": 3680
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "filename": "walk_side_6",
+      "frame": {
+        "w": 460,
+        "h": 460,
+        "x": 460,
+        "y": 3680
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "filename": "walk_straight_up_1",
+      "frame": {
+        "w": 460,
+        "h": 460,
+        "x": 0,
+        "y": 4140
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "filename": "walk_straight_up_2",
+      "frame": {
+        "w": 460,
+        "h": 460,
+        "x": 460,
+        "y": 4140
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "filename": "walk_straight_up_3",
+      "frame": {
+        "w": 460,
+        "h": 460,
+        "x": 0,
+        "y": 4600
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "filename": "walk_straight_up_4",
+      "frame": {
+        "w": 460,
+        "h": 460,
+        "x": 460,
+        "y": 4600
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "filename": "walk_straight_up_5",
+      "frame": {
+        "w": 460,
+        "h": 460,
+        "x": 0,
+        "y": 5060
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "filename": "walk_straight_up_6",
+      "frame": {
+        "w": 460,
+        "h": 460,
+        "x": 460,
+        "y": 5060
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "filename": "walk_diagonal_up_1",
+      "frame": {
+        "w": 460,
+        "h": 460,
+        "x": 0,
+        "y": 5520
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "filename": "walk_diagonal_up_2",
+      "frame": {
+        "w": 460,
+        "h": 460,
+        "x": 460,
+        "y": 5520
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "filename": "walk_diagonal_up_3",
+      "frame": {
+        "w": 460,
+        "h": 460,
+        "x": 0,
+        "y": 5980
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "filename": "walk_diagonal_up_4",
+      "frame": {
+        "w": 460,
+        "h": 460,
+        "x": 460,
+        "y": 5980
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "filename": "walk_diagonal_up_5",
+      "frame": {
+        "w": 460,
+        "h": 460,
+        "x": 0,
+        "y": 6440
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "filename": "walk_diagonal_up_6",
+      "frame": {
+        "w": 460,
+        "h": 460,
+        "x": 460,
+        "y": 6440
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "filename": "idle_1",
+      "frame": {
+        "w": 460,
+        "h": 460,
+        "x": 0,
+        "y": 6900
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "filename": "idle_2",
+      "frame": {
+        "w": 460,
+        "h": 460,
+        "x": 460,
+        "y": 6900
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "filename": "idle_3",
+      "frame": {
+        "w": 460,
+        "h": 460,
+        "x": 0,
+        "y": 7360
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "filename": "idle_4",
+      "frame": {
+        "w": 460,
+        "h": 460,
+        "x": 460,
+        "y": 7360
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "filename": "idle_5",
+      "frame": {
+        "w": 460,
+        "h": 460,
+        "x": 0,
+        "y": 7820
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "filename": "idle_6",
+      "frame": {
+        "w": 460,
+        "h": 460,
+        "x": 460,
+        "y": 7820
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  ],
+  "meta": {
+    "description": "Atlas generado con Atlas Packer Gamma V2",
+    "web": "https://gammafp.github.io/atlas-packer-phaser/"
+  }
+}

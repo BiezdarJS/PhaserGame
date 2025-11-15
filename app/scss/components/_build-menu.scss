@@ -1,0 +1,82 @@
+/* Okno wyboru */
+#buildMenu {
+  display: none;
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0, 0, 0, 0.85);
+  color: #fff;
+  border: 2px solid #666;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+#buildMenu h3 {
+  margin: 0 0 10px 0;
+  text-align: center;
+}
+
+/* Siatka budynków */
+.building-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 120px);
+  grid-gap: 12px;
+  justify-content: center;
+}
+
+.building {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid #999;
+  border-radius: 6px;
+  text-align: center;
+  padding: 5px;
+  cursor: pointer;
+  transition: 0.2s;
+  &__img {
+    background-repeat: no-repeat;
+    background-size: 2000px 2300px;
+    // width: 120px;
+    // height: 120px;
+    background-image: url("../../assets/img/buildings.png");
+    background-size: calc(2000px * 0.4) calc(2300px * 0.4); // = 800x920
+    width: 120px;
+    height: 120px;
+    display: block;
+    margin: auto;
+    position: relative;
+    left: -5px;
+    bottom: 5px;
+    // transform: scale(0.4);
+    transform-origin: center;
+    &--farm {
+      background-position: calc(-1400px * 0.4) calc(-300px * 0.4);
+    }
+    &--goldmine {
+      background-position: calc(-1200px * 0.4) calc(-1200px * 0.4);
+    }
+    &--woodcutters {
+      background-position: calc(-900px * 0.4) calc(-1800px * 0.4);
+    }
+    &--stables {
+      background-position: calc(-600px * 0.4) calc(-1500px * 0.4);
+    }
+    &--stonemill {
+      background-position: calc(-900px * 0.4) calc(-1500px * 0.4);
+    }
+    &--windmill {
+      background-position: calc(-600px * 0.4) calc(-1800px * 0.4);
+    }
+  }
+}
+
+.building:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: scale(1.05);
+}
+
+.building span {
+  display: block;
+  margin-top: 5px;
+  font-size: 14px;
+}
